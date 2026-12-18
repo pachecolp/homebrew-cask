@@ -1,13 +1,13 @@
 cask "itau" do
-  arch arm: "_m1"
+  arch arm: "_silicon", intel: "_intel"
 
   sha256 :no_check
 
   on_arm do
-    version "2.3.2.22"
+    version "2.3.2.25"
   end
   on_intel do
-    version "2.2.2.22"
+    version "2.2.2.25"
   end
 
   url "https://guardiao.itau.com.br/UpdateServer/aplicativoitau#{arch}.dmg"
